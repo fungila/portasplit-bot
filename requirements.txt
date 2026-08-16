@@ -1,0 +1,2 @@
+playwright==1.55.0
+resend>=2.10,<3

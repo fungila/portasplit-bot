@@ -1,0 +1,17 @@
+services:
+  - type: worker
+    name: portasplit-stock-bot
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    autoDeployTrigger: commit
+    envVars:
+      - key: CHECK_INTERVAL
+        value: "180"
+      - key: TEST_EMAIL
+        value: "true"
+      - key: RESEND_API_KEY
+        sync: false
+      - key: ALERT_EMAIL
+        sync: false
+      - key: FROM_EMAIL
+        value: "PortaSplit Bot <onboarding@resend.dev>"
